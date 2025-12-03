@@ -24,7 +24,7 @@ function Navbar() {
 function Header() {
   return (
     <div className="header">
-      <h1>🏬 Amazon Warehouse Management</h1>
+      <h1>🏬 Amazon Warehouse Management System</h1>
       <p>Manage your inventory efficiently and track stock in real time.</p>
     </div>
   );
