@@ -1,0 +1,55 @@
+/* Full Amazon-style background */
+body {
+  background-color: #f2f3f3;  /* Light Amazon grey */
+  margin: 0;
+  font-family: "Amazon Ember", Arial, sans-serif;
+}
+
+/* Main wrapper centered */
+.main-wrapper {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+/* Amazon-style card look */
+.container,
+.card-box {
+  background: #f2f3f3;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  margin-top: 20px;
+}
+
+/* Navbar style similar to AWS/Amazon */
+.navbar {
+  display: flex;
+  gap: 15px;
+  padding: 10px 20px;
+  background: #f2f3f3;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Navbar buttons */
+.navbar button {
+  border: none;
+  background: #fff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  border: 2px solid transparent;
+}
+
+.navbar button:hover {
+  border-color: #ff9900; /* Amazon orange */
+}
+
+/* Active button (current page) */
+.navbar .active {
+  border-color: #ff9900;
+  background: #fff7e6;
+}
+
